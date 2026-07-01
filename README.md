@@ -13,15 +13,18 @@
 
 ## 编译与运行
 
+**前置条件：** CMake ≥ 3.10，支持 C++17 的编译器（GCC ≥ 8 / Clang ≥ 7 / MSVC ≥ 2017）。
+
 ```bash
-# 配置
-cmake -B build -G "MinGW Makefiles"
+# 配置（CMake 自动检测平台生成器）
+cmake -B build
 
 # 编译
 cmake --build build
 
 # 运行测试
-./build/MatrixTest.exe
+./build/MatrixTest          # Linux / macOS
+.\build\MatrixTest.exe      # Windows
 ```
 
 ## 快速开始
@@ -86,12 +89,12 @@ int main() {
 ## 项目结构
 
 ```
-matrix/
+Matrix/
 ├── Matrix.h          # 头文件（类声明）
 ├── Matrix.cpp        # 实现
 ├── test.cpp          # 测试程序
 ├── Matrix.md         # 详细设计文档
-├── CMakeLists.txt     # CMake 构建配置
+├── CMakeLists.txt    # CMake 构建配置
 └── .gitignore
 ```
 
